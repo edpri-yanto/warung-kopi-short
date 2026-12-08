@@ -1,7 +1,7 @@
 warung-kopi-jam3/
 ├── package.json
 ├── script.txt
-├── voice.mp3          <-- (Ganti/unggah file MP3 ElevenLabs kamu ke sini)
+├── voice.mp3
 ├── audio.py
 ├── mix.py
 ├── render.mjs
@@ -11,7 +11,7 @@ warung-kopi-jam3/
     ├── main.js
     ├── paint.js
     ├── motion.js
-    ├── toon.js        <-- (Gabungan toonbase.js + cast warung kopi)
+    ├── toon.js
     ├── story.js
     └── lib/
         └── three.module.js
